@@ -996,7 +996,7 @@
 
 - Размер каждого вложенного элемента `/var/log`
 
-  ![Вывод команды du -sh /var/log/*](../misc/images/report/part12-3.png "Вывод команды du -sh /var/log/*")
+  ![Вывод команды du -sh /var/log/*](../misc/images/report/part12-4.png "Вывод команды du -sh /var/log/*")
 
 ## Part 13. Установка и использование утилиты **ncdu**
 
