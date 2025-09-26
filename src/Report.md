@@ -686,7 +686,7 @@
 
 - Добавь автостарт службы при загрузке системы.
 
-  ![Установка SSHd: sudo apt install openssh-server -y](../misc/images/report/part8-1.png "Установка SSHd")
+  ![Установка SSHd: sudo apt install openssh-server -y](../misc/images/report/part8-2.png "Установка SSHd")
 
   **Пояснение к команде:**
   - `systemctl` \
